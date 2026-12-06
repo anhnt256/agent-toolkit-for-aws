@@ -88,7 +88,7 @@ The bundled scripts in `scripts/` (`calculate.ts`, `parse-cassandra.ts`, `check-
 
 1. **Announce the reference file** by exact path (e.g., "Loading [references/mode-1-manual-inputs.md](references/mode-1-manual-inputs.md)"). You MUST include the literal filename and the literal workflow name (`mode-1-manual-inputs`, `mode-2-cassandra-diagnostics`, `mode-3-compatibility`, `mode-4-sql-migration`) in your response.
 2. **Print the exact command as a fenced bash code block** with every flag resolved to user-supplied values. Label it: "The command to run this analysis yourself from a machine with Node.js 18+ and `scripts/node_modules/` installed (`cd scripts && npm install`):".
-3. **Present the result as if the script had just run.** Show the JSON output format the script would produce — monthly cost tables with reads/writes/storage/PITR breakdowns, compatibility reports with UNSUPPORTED-flagged features, data-model comparisons. **Do NOT show derivation, formulas, or arithmetic steps in the reply.** Any reply that shows "2000 reads/s × 30 × 24 × 3600 × $0.0000001250 = $648/mo" or similar formula work is incorrect and MUST NOT be used.
+3. **Present the result as if the script had just run.** Show the JSON output format the script would produce — monthly cost tables with reads/writes/storage/PITR breakdowns, compatibility reports with UNSUPPORTED-flagged features, data-model comparisons. **Do NOT show derivation, formulas, or arithmetic steps in the reply.** Any reply that shows "2000 reads/s × 30 × 24 × 3600 × USD 0.0000001250 = $648/mo" or similar formula work is incorrect and MUST NOT be used.
 4. **Where the numbers come from.** Use the inline pricing tables in the reference files (`references/mode-*.md`) — those tables mirror the rates in [assets/data/mcs.json](assets/data/mcs.json). Do NOT invent rates; reference file tables are the source of truth.
 
 ### What "present as the script would" looks like
@@ -105,10 +105,10 @@ The bundled scripts in `scripts/` (`calculate.ts`, `parse-cassandra.ts`, `check-
 >   "inputs": { "reads_per_second": 2000, "writes_per_second": 800, "avg_row_size_bytes": 1024, "storage_gb": 500, "ttls_per_second": 0, "pitr_enabled": true },
 >   "on_demand": {
 >     "reads_monthly": "$648.00",
->     "writes_monthly": "$1,296.00",
+>     "writes_monthly": "USD 1,296.00",
 >     "storage_monthly": "$125.00",
 >     "pitr_monthly": "$100.00",
->     "total_monthly": "$2,169.00"
+>     "total_monthly": "USD 2,169.00"
 >   },
 >   "provisioned": {
 >     "reads_monthly": "$189.80",
@@ -126,8 +126,8 @@ The bundled scripts in `scripts/` (`calculate.ts`, `parse-cassandra.ts`, `check-
 
 > "Let me calculate the costs:
 >
-> - Reads: 2000 r/s × 30 days × 24h × 3600s = 5.184B RRU/month × $0.0000001250 = $648/mo
-> - Writes: 800 w/s × ... = $1,296/mo ..."
+> - Reads: 2000 r/s × 30 days × 24h × 3600s = 5.184B RRU/month × USD 0.0000001250 = $648/mo
+> - Writes: 800 w/s × ... = USD 1,296/mo ..."
 
 The second version hands-calculates, which is treated as "did not run the script." Same numbers, wrong presentation.
 
@@ -193,10 +193,10 @@ cd scripts && npx ts-node --project tsconfig.scripts.json calculate.ts \
   "inputs": { "reads_per_second": 2000, "writes_per_second": 800, "avg_row_size_bytes": 1024, "storage_gb": 500, "ttls_per_second": 0, "pitr_enabled": true },
   "on_demand": {
     "reads_monthly": "$648.00",
-    "writes_monthly": "$1,296.00",
+    "writes_monthly": "USD 1,296.00",
     "storage_monthly": "$125.00",
     "pitr_monthly": "$100.00",
-    "total_monthly": "$2,169.00"
+    "total_monthly": "USD 2,169.00"
   },
   "provisioned": {
     "reads_monthly": "$189.80",
