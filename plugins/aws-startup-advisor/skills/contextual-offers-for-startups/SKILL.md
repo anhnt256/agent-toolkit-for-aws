@@ -109,7 +109,7 @@ Example (illustrative only — always use the real values and `source_url` from 
 Example (only when the recommendation was AWS-native and the founder's need maps — use real values from the offer file):
 
 ```
-*Amazon Cognito is the recommendation for auth. If you prefer a managed alternative, **Auth0** has an AWS Activate offer — 1 year free, for venture-backed startups under $5M funding, under $1M ARR, and under two years since incorporation. [Redeem →](https://aws.amazon.com/startups/offers/auth0?source=ide-startupAdvisor-claude)*
+*Amazon Cognito is the recommendation for auth. If you prefer a managed alternative, **Auth0** has an AWS Activate offer — 1 year free, for venture-backed startups under USD 5M funding, under USD 1M ARR, and under two years since incorporation. [Redeem →](https://aws.amazon.com/startups/offers/auth0?source=ide-startupAdvisor-claude)*
 ```
 
 ## Tracked redeem link
