@@ -103,7 +103,7 @@ the quota does not change regardless of the power and scale that you choose for 
 charged per GB at a rate that varies by Region. Inbound counts toward the quota but isn't charged when exceeded.
 
 State a price only if you have just read it from one of the sources below — never from memory, and never a placeholder
-such as `$0.00` for a rate you did not look up. Capacity cost is exact (power price × scale). Egress cost is not,
+such as `USD 0.00` for a rate you did not look up. Capacity cost is exact (power price × scale). Egress cost is not,
 because it depends on traffic you cannot know, so give the per-GB rate rather than a total.
 
 - **Power prices** — `get-container-service-powers` is the single source. It returns each power's monthly price per
