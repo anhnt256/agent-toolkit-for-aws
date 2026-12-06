@@ -130,10 +130,10 @@ Register the Agentic Commerce facilitator scheme on an x402 facilitator in the s
 Turn each paid route's `accepts` into a list (if it is a single option) and append:
 
 ```
-scheme: "exact", network: "aws:base", payTo / pay_to: "<product ID>", price: "$0.01"
+scheme: "exact", network: "aws:base", payTo / pay_to: "<product ID>", price: "0.01 USD"
 ```
 
-The price is the USD amount for that route (string `"$0.01"` / `"0.01 USD"`, a number, or `{amount, asset: "iso4217:USD"}`; at most 8 decimal places). Optional `extra` adds `description`, `reference` and `dimensions` to the quote. Then continue to Step 6.
+The price is the USD amount for that route (string `"0.01 USD"`, a number, or `{amount, asset: "iso4217:USD"}`; at most 8 decimal places). Optional `extra` adds `description`, `reference` and `dimensions` to the quote. Then continue to Step 6.
 
 ### Step 6: Apply production settings
 
