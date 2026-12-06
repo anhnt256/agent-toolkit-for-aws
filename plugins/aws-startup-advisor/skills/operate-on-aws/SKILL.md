@@ -201,7 +201,7 @@ to review — and none of them discloses cost. So a user connected through it ma
 investigation costs. Whichever skill's flow ends up running, these still hold:
 
 - **Before the first investigation in a session** on a connection this skill did not set up, give the cost
-  in one line — about $2.50–$4.00 per investigation, billed per second, and how to cancel — then proceed.
+  in one line — about USD 2.50–4.00 per investigation, billed per second, and how to cancel — then proceed.
   Once per session; do not repeat it before every investigation.
 - **Before first-time setup**, show the combined notice and wait for the Yes, even if that plugin's setup
   flow is the one writing the MCP configuration. Never hand setup to it to skip the approval.
@@ -331,8 +331,8 @@ shown or created yet — the notice goes out at CONFIRM, together with the acces
 **1. What it costs.** Write approximate amounts with "about", never "~": some chats render text between two
 tildes as strikethrough, which makes a price look withdrawn.
 
-- $0.0083 per agent-second — about **$29.88 per agent-hour**
-- One investigation runs 5–8 minutes, so roughly **$2.50–$4.00**
+- USD 0.0083 per agent-second — about **$29.88 per agent-hour**
+- One investigation runs 5–8 minutes, so roughly **USD 2.50–4.00**
 - Billed per second, only while the agent is actively working
 - New Ops Agent customers get a 2-month free trial, starting with their first operational task. Each
   trial month includes up to 10 agent spaces, 20 h investigations, 15 h evaluations, and 20 h on-demand
@@ -342,7 +342,7 @@ tildes as strikethrough, which makes a price look withdrawn.
 - Connected services (CloudWatch Logs Insights queries, trace retrievals) bill separately
 
 Say "new customers are eligible" for the trial. No check reliably says whether a given account is still
-in it, so never claim it is, and never promise $0.
+in it, so never claim it is, and never promise USD 0.
 
 **2. What it draws on.** If credentials already work, read the account — see
 [`references/checking-credits.md`](references/checking-credits.md). This lookup is optional: never ask
@@ -414,7 +414,7 @@ credit balance, whose money it is), but keep every part:
 >
 > **Free trial and costs:** New Ops Agent customers are eligible for a two-month free trial, starting
 > with their first operational task. Each trial month includes up to 20 hours of investigations. Usage
-> beyond that, or after the trial, is billed at $0.0083 per agent-second (about $2.50–$4.00 for a typical
+> beyond that, or after the trial, is billed at USD 0.0083 per agent-second (about USD 2.50–4.00 for a typical
 > investigation). Connected AWS services may have additional charges.
 >
 > **AWS Activate credits:** If you have available AWS Activate credits that apply to Ops Agent, AWS
