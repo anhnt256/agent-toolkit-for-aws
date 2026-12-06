@@ -110,7 +110,7 @@ Review code for concurrency safety. LMI runs multiple invocations concurrently p
 
 ### Pricing (always mention when discussing costs)
 
-- **Three components**: EC2 instance hours + 15% management fee + $0.20/1M requests
+- **Three components**: EC2 instance hours + 15% management fee + USD 0.20/1M requests
 - **Savings Plans**: Compute Savings Plans apply to the EC2 portion (up to 60-72% discount)
 - **The 15% fee** is charged on top of EC2 cost for AWS managing provisioning, patching, scaling, lifecycle
 - **GPU-accelerated functions**: check [AWS Lambda pricing](https://aws.amazon.com/lambda/pricing/) for the GPU management fee and instance prices
